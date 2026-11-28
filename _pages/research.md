@@ -65,6 +65,9 @@ permalink: /research/
 
 ## Contracting    
 
+(NEW!) **Fisher Information, the Cost of Incentives, and Uniqueness of the Second-Best Solution** (with Marc Dordal i Carreras)    
+- [Draft](/files/canonical_agency_uniqueness.pdf), [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7764458)      
+
 **Managerial Incentives, Financial Innovation, and Risk-Management Policies** (with Son Ku Kim and Sheridan Titman)      
 - [Draft](/files/Risk_Management.pdf), [NBER WP](https://www.nber.org/papers/w34211), [Slides](/files/Risk_Management_slides.pdf), [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5197516)           
 
