@@ -7,6 +7,7 @@ permalink: /columns/
 
 [Labour markets will avoid a wage-price spiral](/files/OA_Spirals.pdf)
 
+[South Korea's trade surplus will not rescue the won](/files/OA_KoreanWon.pdf)
 <br>
 <br>
 
