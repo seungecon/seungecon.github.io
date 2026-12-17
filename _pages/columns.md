@@ -8,6 +8,9 @@ permalink: /columns/
 [Labour markets will avoid a wage-price spiral](/files/OA_Spirals.pdf) (September 9, 2026)
 
 [South Korea's trade surplus will not rescue the won](/files/OA_KoreanWon.pdf) (November 26, 2026)
+
+[Japan will tie fiscal plans to a weak yen](/files/OA_JapanFEFSA.pdf) (December 16, 2026)
+
 <br>
 <br>
 
