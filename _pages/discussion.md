@@ -34,10 +34,9 @@ permalink: /discussion/
 **Geopolitics + Economic Development**        
 - [Slides](/files/Geopolitics_economy.pdf) (Green Templeton College, Oxford)
 
----
-
-
 
 **A Global Approach to New Keynesian Macroeconomics**        
 - [Slides](/files/KU_lecture_global.pdf) (Korea University, Economics Department)        
+
+---
 
