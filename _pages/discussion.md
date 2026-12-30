@@ -24,13 +24,18 @@ permalink: /discussion/
 **Optimal Communication in Banking Supervision** (by Jeong Ho (John) Kim, Kyungmin Kim, Victoria Liu, and Noam Tanner)           
 - [Slides](/files/CAFM_2024.pdf) (CAFM 2024 Seoul)     
 
+---
+
 <br>
 <br>
 
 ## Other Lectures
 
 **Geopolitics + Economic Development**        
-- [Slides](/files/Geopolitics_economy.pdf) (Green Templeton College, Oxford)        
+- [Slides](/files/Geopolitics_economy.pdf) (Green Templeton College, Oxford)
+
+---
+
 
 
 **A Global Approach to New Keynesian Macroeconomics**        
