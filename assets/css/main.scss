@@ -66,3 +66,9 @@ body {
 .greedy-nav a:hover {
   color: #9A7442 !important;
 }
+
+/* Hide Sitemap link in footer */
+
+.page__footer a[href*="sitemap"] {
+  display: none !important;
+}
