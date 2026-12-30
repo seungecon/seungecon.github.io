@@ -39,30 +39,26 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
-
 body {
   background-color: #FAF3E0;
-}/* Navigation bar - unified cream background */
+}
+
+/* Navigation bar - unified cream background */
+
+.masthead,
+.masthead__inner-wrap,
+.greedy-nav,
+.greedy-nav .visible-links,
+.greedy-nav .hidden-links {
+  background-color: #FAF3E0 !important;
+}
 
 .masthead {
-  background: #FAF3E0 !important;
   border-bottom: none !important;
 }
 
-.masthead__inner-wrap {
-  background: #FAF3E0 !important;
-}
-
-.greedy-nav {
-  background: #FAF3E0 !important;
-}
-
-.greedy-nav .visible-links,
-.greedy-nav .hidden-links {
-  background: #FAF3E0 !important;
-}
-
 /* Navigation typography */
+
 .greedy-nav a {
   color: #514A3D !important;
 }
