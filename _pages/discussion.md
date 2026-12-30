@@ -5,6 +5,7 @@ permalink: /discussion/
 
 ## Discussion Slides
 
+---
 
 **Waiting to Hire and Unemployment Crises** (by Anastasiia Antonova, Edouard Challe, and Mykhailo Matvieiev)       
 - [Slides](/files/waiting_to_hire_discussion.pdf) (2026 Oxford / NY Fed / Bank of England Monetary Economics Conference)
@@ -30,6 +31,8 @@ permalink: /discussion/
 <br>
 
 ## Other Lectures
+
+---
 
 **Geopolitics + Economic Development**        
 - [Slides](/files/Geopolitics_economy.pdf) (Green Templeton College, Oxford)
