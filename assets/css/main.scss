@@ -72,3 +72,8 @@ body {
 .page__footer a[href*="sitemap"] {
   display: none !important;
 }
+
+/* Remove entire footer */
+.page__footer {
+  display: none !important;
+}
