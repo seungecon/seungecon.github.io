@@ -11,6 +11,8 @@ permalink: /columns/
 
 [Japan will tie fiscal plans to a weak yen](/files/OA_JapanFEFSA.pdf) (December 16, 2026)
 
+---
+
 <br>
 <br>
 
