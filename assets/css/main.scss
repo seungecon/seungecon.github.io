@@ -80,3 +80,12 @@ body,
 .page__footer {
   display: none !important;
 }
+
+/* Research section dividers */
+
+hr {
+  border: 0;
+  border-top: 1px solid #D8CBB3;
+  margin: 2em 0;
+  width: 100%;
+}
