@@ -43,3 +43,29 @@
 body {
   background-color: #FAF3E0;
 }
+
+
+/* Top navigation */
+.masthead,
+.masthead__inner-wrap,
+.greedy-nav,
+.greedy-nav .visible-links {
+  background-color: #EDE3CC !important;
+}
+
+.masthead {
+  border-bottom: 1px solid #E0D4BD;
+}
+
+.greedy-nav a {
+  color: #514A3D !important;
+}
+
+.greedy-nav a:hover {
+  color: #9A7442 !important;
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: #F3EAD8 !important;
+}
