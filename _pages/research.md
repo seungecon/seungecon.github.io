@@ -5,6 +5,8 @@ permalink: /research/
 
 ## Macro-Monetary
 
+---
+
 **Higher-Order Forward Guidance** (with Marc Dordal i Carreras)    
 - [Draft](/files/Higher_order_forward_guidance.pdf), [Published Version](https://www.sciencedirect.com/science/article/pii/S0022053125001541?via%3Dihub), [Slides](/files/HOFG_slides_RANK.pdf), [TANK Slides](/files/HOFG_slides_short.pdf), [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4734631), [CESifo Working Paper (Old Version)](/files/HOFG_ceisfo.pdf)    
 - _Journal of Economic Theory_, Volume 231, January 2026
@@ -36,6 +38,8 @@ permalink: /research/
 
 
 ## Macro-Finance
+
+---
 
 **Beliefs and the Net Worth Trap** (with Goutham Gopalakrishna and Theofanis Papamichalis)    
 - [Draft](/files/Optimism.pdf), [Published Version](https://www.sciencedirect.com/science/article/pii/S0022053125000791), [Slides](/files/Optimism_slides.pdf), [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3932647), [Summary](https://www-2.rotman.utoronto.ca/insightshub/finance-investing-accounting/investor-optimism), [Media](https://www.theglobeandmail.com/investing/personal-finance/article-are-optimists-better-investors-maybe-not/?utm_medium=email&utm_source=On%20Money&utm_content=2026-3-17_19&utm_term=Are%20optimists%20better%20investors%3F%20Maybe%20not&utm_campaign=newsletter&cu_id=To20cxPCbntxId7xeHMJz7A0j53QMPnh)               
@@ -70,6 +74,8 @@ permalink: /research/
 
 ## Contracting    
 
+---
+
 (NEW!) **Fisher Information, the Cost of Incentives, and Uniqueness of the Second-Best Solution** (with Marc Dordal i Carreras)    
 - [Draft](/files/canonical_agency_uniqueness.pdf), [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7764458)      
 
@@ -89,6 +95,8 @@ permalink: /research/
 
 
 ## Work in Progress
+
+---
 
 **Re-estimating r-star with rp-star** (with Marc Dordal i Carreras and Runhuan Wang)     
 
